@@ -2,7 +2,7 @@
   "version": "5.3.4",
   "releaseType": "normal",
   "minVersion": "3.1.0",
-  "changelog": "SHANEX Print Manager Pro V5.3.4\n\n- Fixed an issue causing solid black prints.\n- Fixed print tracking errors to improve printing status accuracy.",
+  "changelog": "SHANEX Print Manager Pro V5.3.4\n\nවැදගත් නිවේදනයයි: https://my.shanex.lk හි ගිණුමක් නොමැති නම් මෙම යාවත්කාලීනය (Update) ස්ථාපනය නොකරන්න. යාවත්කාලීන කිරීමට පෙර ඔබගේ SHANEX ගිණුම සාදා ගන්න.\n\n- Fixed an issue causing solid black prints.\n- Fixed print tracking errors to improve printing status accuracy.",
   "installer": {
     "url": "https://github.com/shashmithx/shanex-print-manager-releases/releases/download/V5.3.4/SHANEX-Print-Manager-Pro-Setup-5.3.4.exe",
     "sha256": "6ef4ff88f3aa7b426a20ab84e49e9259079f72bb17edf4900afcdd5d2ca18b67",
