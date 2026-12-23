@@ -1,62 +1,83 @@
-# SHANEX Print Manager Pro v5.3.0
+# SHANEX Print Manager Pro V6
 
-**[Download for Windows x64](https://github.com/shashmithx/shanex-print-manager-releases/releases/download/V5.3.0/SHANEX-Print-Manager-Pro-Setup-5.3.0.exe)** · **[View All Releases](https://github.com/shashmithx/shanex-print-manager-releases/releases)**
-
-SHANEX Print Manager Pro is a complete print-shop workflow platform for customer jobs, PDF printing, POS, scanning, printer monitoring, WhatsApp printing, and multi-PC shop operations.
-
----
-
-## What's New in v5.3.0
-
-Version 5.3.0 focuses on clear visual progress for file importing and WhatsApp downloads, smoother printing for scanned and mixed PDF documents, and a safer Backup & Fresh Start experience.
-
-### Live File Import & Download Progress
-
-- Added smooth animations while files are importing into a customer queue, with a clear green confirmation when importing has finished.
-- Added a live **WhatsApp Download Queue** progress bar so you can see active downloads, waiting files, and completed downloads at a glance.
-- Click the Download Queue bar anytime to expand and see which files are currently downloading, waiting next, or recently finished.
-- Files that are still being prepared now show a clear importing indicator instead of an error state until they are ready to print.
-
-### Smoother PDF & Scanned Document Printing
-
-- Scanned past papers and PDF pages containing both images and text overlays now print smoothly instead of being blocked or skipped.
-- Standard text documents continue printing cleanly and sharply as before.
-
-### Safer Backup & Fresh Start
-
-- Improved **Backup & Fresh Start** to back up your data first while keeping your personalized shop settings, price lists, print presets, shortcuts, and themes.
-- Automatically clears old WhatsApp sessions and temporary files during a fresh start so the app starts completely clean.
-- Asks for your separate confirmation after a fresh start if you also want to clean up old files in your downloads folder, or keep all downloaded files untouched.
-- Allows starting Backup & Fresh Start smoothly without getting blocked when a printer or background task is slow to respond.
-
-### WhatsApp & Everyday Reliability
-
-- Improved WhatsApp download handling, recovery, and customer queue responsiveness.
-- General stability, speed, and usability improvements throughout the application.
-
----
-
-# 🚀 SHANEX Print Manager V6 Native
+**[Download for Windows x64](https://github.com/shashmithx/shanex-print-manager-releases/releases)** · **[View All Releases](https://github.com/shashmithx/shanex-print-manager-releases/releases)**
 
 **Your Entire Print Shop. One Powerful App.**
 
-**Four ways to receive orders. One smart way to manage them.**
+SHANEX Print Manager Pro brings print jobs, PDF workflows, customer communication, POS, payments, printer controls, and day-to-day shop operations into one workspace.
 
-🌐 **Online Printing** · 🏪 **Self-Service Kiosk** · 💬 **WhatsApp Printing** · 🚶 **Walk-in Jobs**
+---
 
-🗂️ **Live Job Dashboard** · 🧮 **Smart Print Estimator** · 🖨️ **Smart Printing** · 👁️ **Quick Look**
+## What's New in V6
 
-💰 **Business Management** · ⚡ **All-New Native Windows Experience**
+V6 is a major evolution of SHANEX Print Manager, with a redesigned workspace, expanded document workflows, smarter checkout, and more connected ways to receive and manage customer work.
 
-**More Orders. Less Effort. Bigger Possibilities.**
+### Modern Workspace & Settings
 
-➡️ **[V6.0.4 Release Candidate Highlights](V6.0.4_RELEASE_NOTES.md)**
+- Introduced a refreshed Settings experience with searchable navigation and reorganized sections for accounts, system, files, automation, connections, printers, pricing, WhatsApp, and appearance.
+- Added customizable customer-card layouts with presets, live preview, and theme-specific templates.
+- Refined the interface with optional frosted-glass effects, responsive controls, and improved theme consistency.
+- Preserved the SHANEX V4 Classic customer-card appearance and familiar quick actions as an available style.
 
-📋 [All V6 Native Highlights](V6_NATIVE_RELEASE_NOTES.md)
+### PDF Library & Document Workflow
 
-📦 **[View Releases & Downloads](https://github.com/shashmithx/shanex-print-manager-releases/releases)**
+- Added **Twin Files / PDF Link Manager** to manage linked PDF files and matching copies using file hashes.
+- View linked-file status and apply library bindings directly to active queue items.
+- Improved PDF Quick Look with page separation, drag-to-separate controls, optional page numbering, and clearer preview styling.
+- Added automatic PDF colour and black-and-white separation with duplex-aware handling.
+- Improved handling of separated PDF outputs and queue organization.
 
-> Feature availability varies by build. Please check individual release notes before installing.
+### Image Studio & Imposition
+
+- Added Free Transform-style controls for moving, rotating, and proportionally scaling artwork.
+- Improved per-copy placement controls and source tracking for edited images and merged PDF originals.
+- Added the ability to restore edited source files to the main print queue.
+- Added true Multiply blending for carbon-copy paper tinting and refreshed Imposition Studio controls.
+
+### POS, Checkout & Receipts
+
+- Redesigned the Checkout and Take Payment experience with a clearer three-pane workflow.
+- Improved checkout discounts, customer tiers, and pricing consistency.
+- Added more flexible receipt output, including a unified thermal output mode.
+- Added a WhatsApp receipt designer with customizable layouts, colours, and live preview, including new ready-made receipt styles.
+- Improved quotation PDF pagination, letterhead previews, and discounted POS line snapshots.
+
+### Connected Customer Channels
+
+- Expanded Account Center with connected email intake for Gmail and Yahoo, including on-demand attachment downloads and automatic sync.
+- Added Telegram account connection using QR sign-in, with an isolated background worker and opt-in chat access.
+- Improved WhatsApp media recovery, customer matching, download reliability, and queue synchronization.
+- Added customer chat link downloading and improved public Facebook post/gallery importing.
+- Added channel-aware customer workflows and clearer online/web job filtering.
+
+### Printing, Reliability & Platform Improvements
+
+- Improved printer capability handling, print settings synchronization, duplex behaviour, and print dispatch reliability.
+- Improved Windows print-job completion detection and queue handling.
+- Improved background processing and database performance for large WhatsApp histories and customer queues.
+- Added backup verification and a safer **Backup & Fresh Start** workflow that can preserve personalized shop settings.
+- Added Unix/Linux compatibility work, including CUPS capability support and a protected Linux installer workflow. Availability depends on the published platform build.
+
+---
+
+## V6 Native Platform Highlights
+
+### Four Ways to Receive Orders
+
+- **Online Printing** – receive and organize customer web orders.
+- **Self-Service Kiosk** – support customer-operated printing workflows.
+- **WhatsApp Printing** – turn customer-shared documents into print jobs.
+- **Walk-in Jobs** – manage everyday counter orders.
+
+### One Workspace to Run the Shop
+
+- **Live Job Dashboard** – review jobs, priorities, and progress.
+- **Smart Print Estimator** – prepare estimates and quotations.
+- **Smart Printing** – manage layouts, duplex, page ranges, and print settings.
+- **Quick Look** – preview and prepare documents.
+- **Business Management** – manage customers, bills, payments, sales, and reports.
+
+> Feature availability varies by platform and build. Online orders, kiosk workflows, and connected services may require configuration. Check the individual tagged release notes for build-specific availability and known limitations.
 
 ---
 
@@ -112,11 +133,12 @@ Version 5.3.0 focuses on clear visual progress for file importing and WhatsApp d
 
 ## Upgrade Notes
 
-- Existing customer data, print settings, prices, and templates are preserved during standard upgrades.
-- Existing themes remain available.
-- No manual migration is required for standard local installations.
+- Existing customer data, print settings, prices, and templates are intended to be preserved during supported standard upgrades.
+- Always create a backup before upgrading a production print shop.
+- Platform-specific features and migration requirements are documented in the relevant release notes.
 
 See [CHANGELOG.md](CHANGELOG.md) for version-by-version changes, or view [all releases](https://github.com/shashmithx/shanex-print-manager-releases/releases).
 
 ---
+
 © 2024–2026 SHANEX.LK · Developed by Shashmith Ayoddaya
