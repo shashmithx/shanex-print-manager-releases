@@ -2,6 +2,34 @@
 
 All notable user-facing changes to SHANEX Print Manager Pro are documented here.
 
+## v6.0.0 - 2026-12-23
+
+### Major Release — Native Windows Experience
+
+- Introduced the V6 native Windows experience and a refreshed unified workspace for print-shop operations.
+- Brought online, kiosk, WhatsApp and walk-in work into a unified job-management workflow, with job visibility, priorities and progress tracking.
+- Added a smart print-estimation workflow for preparing estimates and quotations.
+- Expanded document preparation with improved print controls, Quick Look, PDF handling and print-layout tools.
+- Improved Image Studio with free transform, proportional scaling, rotation and per-copy positioning.
+- Added PDF Link Manager workflows for linking and unlinking related files using file hashes.
+- Improved POS checkout and payment workflows, including a redesigned take-payment experience, tier discounts and receipt handling.
+- Expanded customer communication and intake workflows across WhatsApp, Telegram, connected email and supported social imports.
+- Added customizable customer-card templates, presets, live previews and theme-aware layouts.
+- Refreshed Settings with improved navigation, search and shared controls across application sections.
+- Improved print-shop reliability through WhatsApp media recovery, customer identity handling, queue performance, database maintenance and backup verification.
+- Added workflow refinements including numbered duplicate jobs, Ctrl+J shortcuts, optional PDF page numbering and drag-to-separate PDF pages.
+
+> Feature availability depends on the configured services and the installed build. See the V6 README and tagged release for current download and upgrade information.
+
+## v5.1.4 - 2026-11-03
+
+### Improved
+
+- Reduced disruptive error and warning pop-ups for non-critical background issues.
+- Routine background errors are now recorded in logs rather than repeatedly interrupting the user interface.
+
+> This change improves error presentation; it does not mean all underlying errors have been eliminated.
+
 ## v5.0.4 - 2026-08-28
 
 ### Added
